@@ -1,0 +1,39 @@
+# 認証情報
+.env
+
+# テスト画像
+*.jpg
+*.png
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# 仮想環境
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Playwrightのスクリーンショット
+*_error.png
+*_preview.png
+*_debug.png
+
+# ログファイル
+*.log
+
+# HTML
+*.html
